@@ -1,6 +1,3 @@
-# LevelPoints Permissions
-## Here on this page is all the permission nodes for levelpoints
-
 
 
 ***
