@@ -1,3 +1,5 @@
-# Levelpoints 1.2.0.0 and above WIKI page
+# LevelPoints
+This is the offical LevelPoints wiki, this wiki will go over all the file structures and the LevelPoints API if you are a developer
 
-on this wiki page there will be command uses and permissions as well as some depth on how to setup levelpoints
+After reading this wiki if you are still confused join the support discord
+Discord: [Link](https://discord.com/invite/rApD6FS)
