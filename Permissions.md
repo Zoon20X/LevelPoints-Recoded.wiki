@@ -5,6 +5,7 @@
 
 ***
 Admin Permissions:
+
 `lps.*` **This permission will give the user all permissions listed**
 
 `lps.admin.help` **This permission will give the user access to /adminlps**
@@ -26,5 +27,9 @@ Admin Permissions:
 `lps.admin.prestige.remove` **This permission gives the user access to removing prestige from users
 
 `lps.admin.reload` **This permission is for reloading the plugin**
+***
+***
+Player Permissions:
+
 
 ***
