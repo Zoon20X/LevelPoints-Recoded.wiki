@@ -31,5 +31,19 @@ Admin Permissions:
 ***
 Player Permissions:
 
+`lps.player.info` **This permission is needed for /lps info and /lps info <player>
+
+`lps.player.help` **This permission is needed to see /lps
+
+`lps.player.info.other` **Players using /lps info <player> need this permission ontop of lps.player.info**
+
+`lps.player.exp.block` **Required by players to earn any exp from blocks
+
+`lps.player.exp.timed` **Required by players to earn exp from timedEXP function
+
+`lps.player.exp.mobs` **Required by players to earn exp from any mobs
+
+`lps.player.exp.pvp` **Required by players to earn exp from pvp
+
 
 ***
