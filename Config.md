@@ -4,7 +4,8 @@
 ## SQL
 Sql is very useful for anyone wanting to create a network that uses levels, this doesn't have to be the only option but is mostly used for it.
 *Warning using sql does still keep player files due to being a fallback if the sql fails to connect or crashes*
-```MySQL:
+```yaml
+MySQL:
   Enabled: false #Change to true to enable, changing this will require a server restart
   Data:
     host: "localhost" #leave as localhost if sql is ran on the same machine
@@ -17,7 +18,8 @@ Sql is very useful for anyone wanting to create a network that uses levels, this
 ```
 ## TimedEXP
 TimedExp is a global exp buff that runs every specified ticks giving all players online a selected amount that can be configured
-```TimedEXP:
+```yaml
+TimedEXP:
   Global: #option for global exp
     Enabled: false #change to true to enable, requires restart when changing
     Amount: 2.5 #amount of exp that is given when the time is reached
