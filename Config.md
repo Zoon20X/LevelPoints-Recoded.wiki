@@ -23,4 +23,5 @@ TimedEXP:
   Global: #option for global exp
     Enabled: false #change to true to enable, requires restart when changing
     Amount: 2.5 #amount of exp that is given when the time is reached
-    Time: 200``` #amount of time specified in ticks this example is 10 seconds
+    Time: 200 #amount of time specified in ticks this example is 10 seconds
+```
