@@ -11,6 +11,7 @@ NetworkShare:
     Port: 3000 #this is a additional port you need to open if the proxy is on a different network/machine to the server
     ServerID: #this server ID is generated on boot, this will be tagged by the CNS proxy
 ```
+
 # Lang.yml
 This file holds all messages except a few debug messages that the plugin utilizes. All messages in this file can be customized
 This file can be reloaded and does not require a restart!
