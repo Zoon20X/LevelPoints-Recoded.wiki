@@ -184,7 +184,7 @@ Blocks:
 This file is where you can allow players to gain exp for killing mobs, but also limit what levels can damage mobs
 This file can be reloaded and does not require a restart!
 ***
-```
+```yaml
 Mobs:
   Enabled: true
   Settings:
