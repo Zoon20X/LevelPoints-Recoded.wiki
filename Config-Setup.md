@@ -17,7 +17,6 @@ This file holds all messages except a few debug messages that the plugin utilize
 This file can be reloaded and does not require a restart!
 ***
 ```yaml
-file-version: '12'
 Lang:
   Reload:
     Enabled: true
@@ -154,6 +153,18 @@ Experience:
   Formula: 50 * {lps_level}
 ```
 ***
+# TopSettings.yml
+This file is where you can setup all top player settings, such as pages, how many users per page, and how often the toplist updates
+This file can be reloaded and does not require a restart!
+***
+```yaml
+Enabled: true
+
+MaxPages: 3
+MaxSlotsPerPage: 10
+UpdateIteration: 60
+```
+***
 # BlockSettings.yml
 This file is where you can allow players to gain exp for breaking blocks, but also limit what levels can break and place blocks
 This file can be reloaded and does not require a restart!
@@ -167,4 +178,18 @@ Blocks:
       RequiredLevel:
         Break: 0
         Place: 2
+```
+***
+# MobSettings.yml
+This file is where you can allow players to gain exp for killing mobs, but also limit what levels can damage mobs
+This file can be reloaded and does not require a restart!
+***
+```
+Mobs:
+  Enabled: true
+  Settings:
+    ZOMBIE:
+      Exp: 1.0
+      RequiredLevel:
+        Attack: 2
 ```
