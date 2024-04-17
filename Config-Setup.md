@@ -17,6 +17,13 @@ This file holds all messages except a few debug messages that the plugin utilize
 This file can be reloaded and does not require a restart!
 ***
 ```yaml
+Progressbar:
+  MinStep: 1
+  MaxStep: 5
+  VisualBorder: "&8┃"
+  VisualCompletedStep: "&a░"
+  VisualUncompletedStep: "&7░"
+
 Lang:
   Reload:
     Enabled: true
