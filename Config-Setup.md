@@ -152,7 +152,7 @@ Max:
 
 Experience:
   Formula: 50 * {lps_level}
-
+```
 ***
 # BlockSettings.yml
 This file is where you can allow players to gain exp for breaking blocks, but also limit what levels can break and place blocks
