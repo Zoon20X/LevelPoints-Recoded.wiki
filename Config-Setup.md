@@ -1,5 +1,6 @@
 
 # Config.yml
+The default config.yml file is not reloadable, this file holds cruical settings that require a reboot to take affect
 ***
 ## CrossNetworkStorage - CNS
 ```yaml
