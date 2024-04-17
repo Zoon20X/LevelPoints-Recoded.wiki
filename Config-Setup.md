@@ -11,7 +11,7 @@ NetworkShare:
     Port: 3000 #this is a additional port you need to open if the proxy is on a different network/machine to the server
     ServerID: #this server ID is generated on boot, this will be tagged by the CNS proxy
 ```
-
+***
 # Lang.yml
 This file holds all messages except a few debug messages that the plugin utilizes. All messages in this file can be customized
 This file can be reloaded and does not require a restart!
@@ -133,4 +133,38 @@ MessageEvents:
     Type: ACTIONBAR
     Message: '&3Level: &b{lps_level} &3|&b {lps_exp}/{lps_required_exp} &3| &b{lps_progress_bar}'
 
+```
+***
+# LevelSettings.yml
+This file is where you can change starting exp,level,prestige and change the experience formula for how much exp it takes to level up
+This file can be reloaded and does not require a restart!
+***
+```yaml
+Starting:
+  Level: 1
+  Experience: 0
+  Prestige: 0
+Max:
+  Level: 100
+  Prestige:
+    Enabled: true
+    Value: 10
+
+Experience:
+  Formula: 50 * {lps_level}
+
+***
+# BlockSettings.yml
+This file is where you can allow players to gain exp for breaking blocks, but also limit what levels can break and place blocks
+This file can be reloaded and does not require a restart!
+***
+```yaml
+Blocks:
+  Enabled: true
+  Settings:
+    GRASS_BLOCK:
+      Exp: 1000.0
+      RequiredLevel:
+        Break: 0
+        Place: 2
 ```
