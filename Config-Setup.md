@@ -11,3 +11,125 @@ NetworkShare:
     Port: 3000 #this is a additional port you need to open if the proxy is on a different network/machine to the server
     ServerID: #this server ID is generated on boot, this will be tagged by the CNS proxy
 ```
+# Lang.yml
+This file holds all messages except a few debug messages that the plugin utilizes. All messages in this file can be customized
+This file can be reloaded and does not require a restart!
+***
+```yaml
+file-version: '12'
+Lang:
+  Reload:
+    Enabled: true
+    CenterText: false
+    Message: '&3LevelPoints>> &bReload Complete'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+  Help:
+    Enabled: true
+    CenterText: false
+    Message:
+    - '&3&l&n_____LevelPoints____'
+    - ''
+    - '&b/lps &f-Displays this message'
+    - '&b/lps info (player) &f-Displays player info'
+    - '&b/lps top (page) &f-Displays top players'
+    - ''
+    - '&b() optional, <> required'
+    - '&3--------------------------------'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+  HelpAdmin:
+    Enabled: true
+    CenterText: false
+    Message:
+    - '&3&l&n_____LevelPoints-Admin____'
+    - ''
+    - '&b/adminlps &f-Displays this message'
+    - '&b/adminlps reload &f-Reloads the plugin'
+    - '&b/adminlps exp (add,remove,set) <player> <exp>&f-Modify a players exp'
+    - '&b/adminlps level (add,remove,set) <player> <level>&f-Modify a players level'
+    - '&b/adminlps prestige (add,remove,set) <player> <prestige>&f-Modify a players prestige'
+    - ''
+    - '&b() optional, <> required'
+    - '&3--------------------------------'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+  Info:
+    Enabled: true
+    CenterText: false
+    Message:
+    - '&3&l&n_____Player Info____'
+    - ''
+    - '&bName: &f{player}'
+    - '&bLevel: &f{lps_level}'
+    - '&bPrestige: &f{lps_prestige}'
+    - '&bExp: &f{lps_exp}&b/&f{lps_required_exp}'
+    - '&bIs Maxed: &f{lps_max}'
+    - ''
+    - '&3________________'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+  Top:
+    Enabled: true
+    CenterText: false
+    Message:
+    - '&3&l&m----&3Top Players&m----'
+    - '&3{lps_top_position}. &b{player} &3- &b{lps_level}'
+    - ''
+    - '&b{lps_top_page}/{lps_top_page_max}'
+    - '&3&l&m------------------------'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+      RequiredNumber:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but this requires a number input!'
+  Exp:
+    Enabled: true
+    CenterText: false
+    Message: '&3LevelPoints>> &bUpdated player data for {player}'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+    RequiredNumber:
+      Enabled: true
+      Message: '&4LevelPoints>> &cSorry but this requires a number input!'
+  Level:
+    Enabled: true
+    CenterText: false
+    Message: '&3LevelPoints>> &bUpdated player data for {player}'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+      RequiredNumber:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but this requires a number input!'
+  Prestige:
+    Enabled: true
+    CenterText: false
+    Message: '&3LevelPoints>> &bUpdated player data for &f{player}'
+    Children:
+      NoPermission:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but you do not have permission'
+      RequiredNumber:
+        Enabled: true
+        Message: '&4LevelPoints>> &cSorry but this requires a number input!'
+MessageEvents:
+  OnExp:
+    Enabled: true
+    Type: ACTIONBAR
+    Message: '&3Level: &b{lps_level} &3|&b {lps_exp}/{lps_required_exp} &3| &b{lps_progress_bar}'
+
+```
