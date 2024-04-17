@@ -1,9 +1,7 @@
 
 # Config Setup
 ***
-## SQL
-Sql is very useful for anyone wanting to create a network that uses levels, this doesn't have to be the only option but is mostly used for it.
-*Warning using sql does still keep player files due to being a fallback if the sql fails to connect or crashes*
+## 
 ```yaml
 MySQL:
   Enabled: false #Change to true to enable, changing this will require a server restart
