@@ -15,7 +15,8 @@ NetworkShare:
     Enabled: false
     Address: 127.0.0.1
     Port: 3000
-    ServerID: 6e4ce740-1a64-4913-a279-30850b290f57 ```
+    ServerID: 6e4ce740-1a64-4913-a279-30850b290f57 
+```
 by default it will not be enabled just change it to true to enable the feature.
 now since every server is on the same machine it will just work, nothing more needed to be done from here
 
