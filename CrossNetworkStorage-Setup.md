@@ -27,4 +27,5 @@ for them being on different machines you will need to change the `Address` to th
 
 
 if you're on a minecraft server host, most of them have a way to request additional ports for things such as (Dynmap, Voting), just request a new port on the proxy server and update the port in the `network.yml`, and make sure to update that port in every servers `config.yml` under Port
+
 **MAKE SURE TO RESTART ALL SERVERS AFTER THIS TO ENABLE THE FEATURE AND NOT CAUSE ERRORS, /adminlps reload WILL NOT WORK**
