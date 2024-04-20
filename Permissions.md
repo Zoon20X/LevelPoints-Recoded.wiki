@@ -38,6 +38,7 @@ Admin Permissions:
 ***
 ***
 Player Permissions:
+
 `lps.player` **This permission will give the user access to all player permissions
 
 `lps.player.info` **This permission is needed for /lps info and /lps info <player>
