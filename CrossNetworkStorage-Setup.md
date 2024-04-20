@@ -22,6 +22,9 @@ now since every server is on the same machine it will just work, nothing more ne
 
 ## Different machines
 So your server is running on different machines, it's super simple but requires extra configuration. follow the steps in `Same Machine` and then follow these extra steps for `different machines`.
+
 for them being on different machines you will need to change the `Address` to the public IP of the machine in your proxy server. by default the port is set to `3000` you will also need to open this port so each server can communicate to the proxy, you will only need to open this on the proxy servers machine.
+
+
 if you're on a minecraft server host, most of them have a way to request additional ports for things such as (Dynmap, Voting), just request a new port on the proxy server and update the port in the `network.yml`, and make sure to update that port in every servers `config.yml` under Port
 **MAKE SURE TO RESTART ALL SERVERS AFTER THIS TO ENABLE THE FEATURE AND NOT CAUSE ERRORS, /adminlps reload WILL NOT WORK**
